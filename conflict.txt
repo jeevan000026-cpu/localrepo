@@ -1,0 +1,2 @@
+note pad conflict
+Hello from MASTER
